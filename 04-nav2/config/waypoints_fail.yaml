@@ -1,0 +1,17 @@
+frame_id: map
+max_retries: 1
+if_failure: skip
+
+waypoints:
+  - name: A
+    x: -0.59
+    y: 1.89
+    yaw: 0.0
+  - name: E_unreachable
+    x: -3.54
+    y: -0.01
+    yaw: 0.0
+  - name: B
+    x: 1.71
+    y: 1.42
+    yaw: 0.0
